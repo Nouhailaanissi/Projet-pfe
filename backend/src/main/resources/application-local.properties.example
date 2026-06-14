@@ -1,0 +1,8 @@
+# Copiez ce fichier en application-local.properties et remplissez vos identifiants Gmail.
+# Gmail : activez la validation en 2 étapes puis créez un "Mot de passe d'application".
+# https://myaccount.google.com/apppasswords
+
+spring.mail.username=votre.email@gmail.com
+spring.mail.password=xxxx xxxx xxxx xxxx
+# Si défini, toutes les confirmations de RDV sont envoyées à cette adresse
+medismart.mail.confirmation-to=votre.email@gmail.com
